@@ -1,0 +1,6 @@
+{
+  "name": "Baksa",
+  "description": "Minimalist GTK-inspired video player with hardware acceleration profiles, custom dual-subtitle engine, 10-band audio equalizer, and downloadable Rust + Python + GTK4 native source project. Created by ℒ Ottahen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
