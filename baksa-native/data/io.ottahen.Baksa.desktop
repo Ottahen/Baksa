@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Baksa
+Comment=Minimalist hardware-accelerated video player written in Rust by ℒ Ottahen
+Exec=baksa %U
+Icon=io.ottahen.Baksa
+Terminal=false
+Categories=AudioVideo;Video;Player;GTK;
+MimeType=video/mp4;video/x-matroska;video/webm;video/quicktime;video/avi;
+StartupWMClass=io.ottahen.Baksa

@@ -1,0 +1,33 @@
+/* Baksa GTK4 / libadwaita Minimalist Theme — Created by ℒ Ottahen */
+
+window.background {
+  background-color: #141416;
+  color: #f2f2f5;
+}
+
+headerbar {
+  background-color: #1b1b1e;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: none;
+}
+
+.baksa-viewport {
+  background-color: #09090b;
+}
+
+.baksa-osd {
+  background-color: rgba(24, 24, 27, 0.88);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 14px;
+  padding: 10px 18px;
+}
+
+.baksa-osd-button {
+  min-width: 38px;
+  min-height: 38px;
+}
+
+.baksa-queue {
+  background-color: #1a1a1d;
+  border-left: 1px solid rgba(255, 255, 255, 0.08);
+}

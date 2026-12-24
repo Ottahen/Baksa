@@ -1,0 +1,38 @@
+# Baksa Video Player Configuration
+# Creator: ℒ Ottahen
+
+[video]
+hwdec = "auto-safe"
+gpu_api = "vulkan"
+zero_copy_dmabuf = true
+tone_mapping = "bt.2390"
+deinterlace = "auto"
+interpolation = true
+decoder_threads = 0
+brightness = 0
+contrast = 0
+saturation = 0
+aspect_override = "auto"
+rotation = 0
+
+[subtitles]
+font_family = "Plus Jakarta Sans"
+font_size = 22
+text_color = "#FFFFFF"
+background_color = "#000000"
+background_opacity = 0.52
+outline_width = 1.6
+vertical_offset_pct = 10
+letter_spacing = 0.1
+dual_track_enabled = true
+
+[audio]
+exclusive_output = false
+delay_ms = 0
+dialogue_normalize = false
+eq_preset = "Flat"
+lavfi_eq = ""
+
+[cache]
+demuxer_max_seconds = 60
+ipc_socket = "/tmp/baksa.sock"
